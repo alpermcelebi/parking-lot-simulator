@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+dist/
+debug/
+
+# MPLAB X IDE private settings
+nbproject/private/
+
+# macOS
+.DS_Store
+
+# Compiled output
+*.hex
+*.elf
+*.o
+*.d
+*.map
+*.lst
+*.pre
